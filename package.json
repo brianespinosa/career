@@ -69,7 +69,7 @@
     "@vitest/coverage-v8": "4.1.11",
     "happy-dom": "21.0.4",
     "knip": "6.48.0",
-    "lefthook": "2.2.2",
+    "lefthook": "2.2.4",
     "normalize.css": "8.0.1",
     "sass": "1.108.2",
     "typescript": "7.0.2",
